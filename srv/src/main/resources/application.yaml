@@ -1,0 +1,54 @@
+spring:
+  config.activate.on-profile: default
+
+  datasource:
+    driver-class-name: com.sap.db.jdbc.Driver
+
+#  security:
+#    user:
+#      name: admin
+#      password: admin
+#
+#  autoconfigure:
+#    exclude:
+#      - org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+
+cds:
+  data-source:
+    auto-config:
+      enabled: true
+  security:
+    mock:
+      enabled: false
+    authentication:
+      mode: jwt
+
+management:
+  endpoint:
+    health:
+      show-components: always
+      probes:
+        enabled: true
+
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+  health:
+    defaults:
+      enabled: false
+
+    ping:
+      enabled: true
+
+    db:
+      enabled: true
+
+logging:
+  level:
+    root: INFO
+    com.sap.cds: DEBUG
+sap:
+  xsuaa:
+    enabled: true

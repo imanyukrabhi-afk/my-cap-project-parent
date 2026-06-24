@@ -1,0 +1,40 @@
+### GET request to example server
+# @no-cookie-jar
+POST http://localhost:8080/odata/v4/MyService/processData
+Content-Type: application/json
+
+{
+  "data": {
+    "name": "My Love ",
+    "age": 30,
+    "city": "Patna"
+  }
+}
+
+###
+POST https://6da2a49ctrial.authentication.us10.hana.ondemand.com/oauth/token?grant_type=client_credentials
+Authorization: Basic {{c2ItbXktY2FwLXByb2plY3QhdDY1MzI3Njp5b3VyLWNsaWVudC1zZWNyZXQ=}}
+Content-Type: application/x-www-form-urlencoded
+
+Using your XSUAA service key:
+### Post request 4004
+#POST http://localhost:4004/odata/v4/my/processData
+#Content-Type: application/json
+#
+#{
+#"data": {
+#"name": "Abhi",
+#"age": 25,
+#"city": "Bangalore"
+#}
+#}
+
+### Create Book
+POST http://localhost:8080/odata/v4/CatalogService/Books
+Content-Type: application/json
+
+{
+  "ID": 4,
+  "title": "CAP Book",
+  "stock": 10
+}
