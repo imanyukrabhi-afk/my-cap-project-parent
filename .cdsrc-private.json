@@ -3,6 +3,7 @@
     "[hybrid]": {
       "db": {
         "binding": {
+
           "type": "cf",
           "apiEndpoint": "https://api.cf.us10-001.hana.ondemand.com",
           "org": "6da2a49ctrial",
